@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/codex",
+      "destination": "https://raw.githubusercontent.com/vita8it/Xynapse/main/main.luau",
+      "permanent": true
+    }
+  ]
+}
